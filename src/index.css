@@ -82,3 +82,12 @@ button:focus-visible {
 body {
   background-color: #121113;
 }
+
+@keyframes drawLine {
+  from {
+    height: 0%;
+  }
+  to {
+    height: 100%;
+  }
+}
