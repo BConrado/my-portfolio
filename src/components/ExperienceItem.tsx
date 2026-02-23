@@ -1,9 +1,4 @@
-import {
-  Box,
-  Typography,
-  Stack,
-  Chip,
-} from "@mui/material";
+import { Box, Typography, Stack, Chip } from "@mui/material";
 
 type ExperienceProps = {
   title: string;
@@ -30,10 +25,19 @@ export default function ExperienceItem({
         position: "relative",
         pl: 6,
         pb: 6,
-        borderLeft: "2px solid rgba(137,152,120,0.3)",
+
+        "&::before": {
+          content: '""',
+          position: "absolute",
+          left: 0,
+          top: 0,
+          width: "2px",
+          height: "0%",
+          background: "rgba(137,152,120,0.4)",
+          animation: "drawLine 0.8s ease-out forwards",
+        },
       }}
     >
-
       <Box
         sx={{
           position: "absolute",
